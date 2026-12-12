@@ -3,7 +3,7 @@
 
 SentinelAI is an ongoing Python-based cybersecurity project designed to analyse security events, identify unusual activity, and support the detection of potential security threats using machine learning.
 
-The project combines traditional security event analysis with machine-learning-based anomaly detection to explore how artificial intelligence can improve security monitoring.
+The platform combines traditional security event analysis with machine-learning-based anomaly detection to explore how artificial intelligence can improve security monitoring and threat identification.
 
 ## 🚀 Project Objectives
 
@@ -11,9 +11,9 @@ The project combines traditional security event analysis with machine-learning-b
 - Identify unusual patterns in security data.
 - Apply machine learning to detect anomalous behaviour.
 - Store and manage security events using a structured database.
-- Build a foundation for intelligent security monitoring and threat analysis.
+- Develop a foundation for intelligent security monitoring and threat analysis.
 
-## ⚙️ Technologies
+## ⚙️ Technologies and Tools
 
 - **Python** – Core development language.
 - **Pandas** – Security data processing and analysis.
@@ -38,6 +38,10 @@ The project combines traditional security event analysis with machine-learning-b
 SentinelAI/
 │
 ├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
 ├── src/
 │   ├── __init__.py
 │   ├── anomaly_detector.py
@@ -51,18 +55,60 @@ SentinelAI/
 │   ├── test_detector.py
 │   └── test_event_collector.py
 │
-├── data/
-├── .gitignore
-└── README.md
+└── data/
 ```
+
+## 🛠️ Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/alamujola097-glitch/SentinelAI.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd SentinelAI
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Install the project dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 🧪 Running Tests
+
+SentinelAI uses Pytest for automated testing.
+
+Run the test suite using:
+
+```bash
+python -m pytest -v
+```
+
+The current test suite contains nine passing tests covering the core detection components.
 
 ## 🔬 Development Status
 
 SentinelAI is actively under development.
 
-The current development focuses on improving anomaly detection, strengthening security event analysis, expanding automated testing, and developing more advanced threat detection capabilities.
+Current development focuses on improving anomaly detection, strengthening security event analysis, expanding automated testing, and developing more advanced threat detection capabilities.
 
-Future development goals include:
+### Future Development Goals
 
 - Improved anomaly detection accuracy.
 - Advanced threat classification.
@@ -82,4 +128,4 @@ Mechanical Engineering Graduate | Python Developer | Aspiring AI & Cybersecurity
 
 ---
 
-*SentinelAI is an independent learning and engineering project. It is not yet a production-ready security product.*
+*SentinelAI is an independent learning and engineering project. It is currently under development and is not yet a production-ready security product.*
