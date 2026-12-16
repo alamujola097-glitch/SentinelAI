@@ -141,3 +141,58 @@ def detect_anomalies(model, events):
         })
 
     return results
+
+
+def generate_investigation_report(incident):
+    """Generate a structured investigation report for an anomaly."""
+
+    if not incident.get("anomaly"):
+        raise ValueError(
+            "Investigation reports can only be generated for anomalies."
+        )
+
+    source_ip = incident.get("source_ip", "Unknown")
+    failed_logins = incident.get("failed_logins", 0)
+    successful_logins = incident.get("successful_logins", 0)
+    unique_usernames = incident.get("unique_usernames", 0)
+    anomaly_score = incident.get("anomaly_score", 0)
+
+    return {
+        "incident_summary": (
+            f"Unusual authentication activity detected from "
+            f"source IP {source_ip}."
+        ),
+
+        "source_ip": source_ip,
+
+        "severity": incident.get("severity", "UNKNOWN"),
+
+        "evidence": [
+            f"Failed login attempts: {failed_logins}",
+            f"Successful login attempts: {successful_logins}",
+            f"Unique usernames involved: {unique_usernames}",
+            f"Isolation Forest anomaly score: {anomaly_score:.4f}",
+            incident.get("reason", "No additional explanation available."),
+        ],
+
+        "potential_impact": (
+            "The activity could indicate attempted credential abuse "
+            "or unusual authentication behaviour. Further investigation "
+            "is required to establish its significance."
+        ),
+
+        "investigation_steps": [
+            "Review authentication logs associated with the source IP.",
+            "Identify the accounts involved in the activity.",
+            "Check whether the activity was authorised.",
+            "Look for related suspicious events.",
+            "Review the affected accounts for signs of compromise.",
+        ],
+
+        "recommended_actions": [
+            "Investigate the source IP address.",
+            "Verify the legitimacy of the authentication attempts.",
+            "Consider temporary containment if malicious activity is confirmed.",
+            "Continue monitoring for repeated suspicious behaviour.",
+        ],
+    }

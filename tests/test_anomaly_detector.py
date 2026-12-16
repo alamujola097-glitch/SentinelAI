@@ -3,6 +3,7 @@ import pytest
 from src.anomaly_detector import (
     train_anomaly_detector,
     detect_anomalies,
+    generate_investigation_report,
 )
 
 
@@ -113,3 +114,38 @@ def test_normal_results_include_low_severity():
     assert results[0]["severity"] == "LOW"
     assert results[0]["reason"]
     assert results[0]["recommended_action"]
+
+
+def test_investigation_report_contains_incident_details():
+
+    incident = {
+        "source_ip": "192.168.1.50",
+        "failed_logins": 8,
+        "successful_logins": 0,
+        "unique_usernames": 8,
+        "anomaly_score": -0.0148,
+        "anomaly": True,
+        "severity": "HIGH",
+        "reason": "Unusual authentication activity detected.",
+    }
+
+    report = generate_investigation_report(incident)
+
+    assert report["source_ip"] == "192.168.1.50"
+    assert report["severity"] == "HIGH"
+    assert report["incident_summary"]
+    assert len(report["evidence"]) >= 4
+    assert len(report["investigation_steps"]) >= 3
+    assert len(report["recommended_actions"]) >= 3
+
+
+def test_investigation_report_rejects_normal_activity():
+
+    incident = {
+        "source_ip": "192.168.1.60",
+        "anomaly": False,
+        "severity": "LOW",
+    }
+
+    with pytest.raises(ValueError):
+        generate_investigation_report(incident)
