@@ -100,6 +100,56 @@ The Streamlit dashboard provides:
 - SLA performance visualisation.
 - Response-time analytics.
 
+## 📸 Visual Demonstration
+
+The screenshots below showcase SentinelAI's AI-powered investigation capabilities, SOC incident management workflow, SLA monitoring, and automated testing.
+
+### 1. AI-Powered Investigation
+
+| Demonstration | Screenshot |
+|---|---|
+| Groq API Connection | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/01_groq_api_connection.png) |
+| AI Investigation Report | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/02_groq_ai_investigation.png) |
+| Dashboard AI Investigation | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/03_dashboard_groq_investigation.png) |
+| Improved Investigation Report | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/04_improved_ai_investigation_report.png) |
+| Final AI Integration Test | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/05_final_ai_integration_test.png) |
+
+### 2. SOC Incident Management
+
+| Demonstration | Screenshot |
+|---|---|
+| Incident Management Tests | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/06_incident_management_tests.png) |
+| Complete SOC Incident Management | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/07_complete_soc_incident_management.png) |
+| Incident Priority Queue | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/08_soc_incident_priority_queue.png) |
+| Incident Ageing and Status Monitoring | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/09_incident_ageing_and_status_monitoring.png) |
+
+### 3. SLA Monitoring and Performance Analytics
+
+| Demonstration | Screenshot |
+|---|---|
+| SOC SLA Monitoring | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/10_soc_sla_monitoring.png) |
+| SLA Threshold Tests | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/11_sla_threshold_tests.png) |
+| SLA Performance Overview | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/12_sla_performance_overview.png) |
+| SLA Performance Distribution | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/13_sla_performance_distribution_chart.png) |
+| SLA Breach Analysis | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/14_sla_breach_analysis.png) |
+| SLA Compliance and Breach Rates | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/15_sla_compliance_and_breach_rates.png) |
+
+### 4. Incident Response Time Analytics
+
+| Demonstration | Screenshot |
+|---|---|
+| Incident Response Time Tracking | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/16_incident_response_time_tracking.png) |
+| Average Incident Response Time Analytics | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/17_average_incident_response_time_analytics.png) |
+
+### 5. Testing and Validation
+
+| Demonstration | Screenshot |
+|---|---|
+| Full Regression Test Results | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/18_full_regression_test_results.png) |
+| Database and Incident Workflow Tests | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/19_database_and_incident_workflow_tests.png) |
+| Final SLA Regression Tests | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/20_final_sla_regression_tests.png) |
+| Response Time Analytics Test | [View Screenshot](SentinelAI%20Documentation/08_Final_Demonstration/21_response_time_analytics_test.png) |
+
 ## 🏗️ Project Architecture
 
 SentinelAI follows a modular Python architecture.
@@ -149,7 +199,6 @@ SentinelAI/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── .env
 │
 ├── src/
 │   ├── __init__.py
@@ -169,7 +218,8 @@ SentinelAI/
 ├── logs/
 ├── models/
 │
-└── 08_Final_Demonstration/
+└── SentinelAI Documentation/
+    └── 08_Final_Demonstration/
 ```
 
 ## 🛠️ Installation and Setup
